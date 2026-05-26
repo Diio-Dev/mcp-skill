@@ -23,9 +23,11 @@ Retrieves deal or opportunity information from the CRM for a specific client or 
 ## Tools
 
 ### `search_objects_by_name`
+
 Use to find a contact, deal, or company in the CRM by name. Returns a list of matching objects with their IDs. Always call this first — `get_deal_details` requires an ID that can only come from this tool.
 
 ### `get_deal_details`
+
 Use to retrieve full details of a deal identified by its ID. Never call this without first obtaining the ID from `search_objects_by_name`.
 
 ## Prerequisites
@@ -45,12 +47,14 @@ You need the client or company name. If the user did not mention it, ask before 
 **Input:** "How is the deal with Banco Galicia going?"
 
 **What the skill does:**
+
 1. Calls `search_objects_by_name` with name: "Banco Galicia". One result found.
 2. Calls `get_deal_details` with the returned ID.
 3. Presents deal details.
 
 **Output:**
-```
+
+```text
 **Deal: Banco Galicia**
 
 **Stage:** Proposal sent
@@ -65,11 +69,13 @@ You need the client or company name. If the user did not mention it, ask before 
 **Input:** "What's the status of the deal with Acme?"
 
 **What the skill does:**
+
 1. Calls `search_objects_by_name` with name: "Acme". Returns 3 results: Acme Corp, Acme Retail, Acme Tech.
 2. Asks the user which one to use before continuing.
 
 **Output:**
-```
+
+```text
 Found 3 results for "Acme":
 
 1. Acme Corp
