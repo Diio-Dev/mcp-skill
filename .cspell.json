@@ -1,0 +1,28 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "diio",
+    "Salesforce",
+    "Galicia",
+    "Banco",
+    "López",
+    "Pérez",
+    "Martín",
+    "Carlos",
+    "onboarding",
+    "playbook",
+    "playbooks",
+    "parsimony",
+    "tracker",
+    "trackers",
+    "qualitative",
+    "quantitative",
+    "coaching"
+  ],
+  "ignoreRegExpList": [],
+  "ignorePaths": [
+    "node_modules",
+    ".git"
+  ]
+}

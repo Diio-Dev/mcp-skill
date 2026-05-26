@@ -36,12 +36,15 @@ Provides qualitative analysis and summaries of sales interactions.
 ## Tools
 
 ### `get_conversation_filters`
+
 Always call this first. Returns `playbook_ids`, `group_ids`, and `tracker_identifiers` needed for the next call. Never guess these IDs.
 
 ### `summarize_client_interactions_content`
+
 Provides qualitative analysis of interactions. Pass the name, date range, and any relevant IDs from `get_conversation_filters`.
 
 ### `query_metrics`
+
 Call alongside `summarize_client_interactions_content` when the question also needs numbers or metrics — for example, a coaching brief that needs both counts and qualitative analysis.
 
 ## Instructions
@@ -67,12 +70,14 @@ When the user asks for a qualitative summary or analysis of interactions, follow
 **Input:** "What topics came up most frequently in meetings this week?"
 
 **What the skill does:**
+
 1. Calls `get_conversation_filters`.
 2. Calls `summarize_client_interactions_content` for all meetings in the current week.
 3. Presents findings.
 
 **Output:**
-```
+
+```text
 Most frequent topics — April 27 to May 3, 2026:
 
 1. Salesforce integration — mentioned in 7 meetings
@@ -85,13 +90,15 @@ Most frequent topics — April 27 to May 3, 2026:
 **Input:** "Give me a coaching brief for Ana Demo for this week's 1:1"
 
 **What the skill does:**
+
 1. Calls `get_conversation_filters`.
 2. Calls `query_metrics` with `user_question`: "Meeting and call count for Ana Demo in May 2026".
 3. Calls `summarize_client_interactions_content` for Ana Demo in May 2026.
 4. Presents the analysis.
 
 **Output:**
-```
+
+```text
 Ana Demo — May 2026
 
 12 meetings, 5 calls, 3 written conversations
@@ -108,12 +115,14 @@ Recurring topics: onboarding, CRM integrations, tracker reports
 **Input:** "What feedback did we get from Banco Galicia in the last 3 months?"
 
 **What the skill does:**
+
 1. Calls `get_conversation_filters` to retrieve the tracker identifier that could apply.
 2. Calls `summarize_client_interactions_content` for Banco Galicia in the last 3 months.
 3. Presents findings.
 
 **Output:**
-```
+
+```text
 Banco Galicia — February 1 to April 30, 2026:
 
 Feedback received: appreciated dashboard usability, raised concerns about implementation timelines, asked about Salesforce integration roadmap
@@ -128,12 +137,14 @@ Pending commitments: send updated implementation timeline before May 10
 **Input:** "How did the enterprise team do this month qualitatively?"
 
 **What the skill does:**
+
 1. Calls `get_conversation_filters` to retrieve the group IDs for the enterprise team and the tracker identifier for `'performance'`.
 2. Calls `summarize_client_interactions_content` with those IDs for the current month, and with the tracker identifier for performance.
 3. Presents findings.
 
 **Output:**
-```
+
+```text
 Enterprise team — May 2026
 
 Key themes: strong product demo quality, inconsistent handling of pricing objections, good discovery in early-stage deals
@@ -146,12 +157,14 @@ Patterns: deals with more than 3 interactions are progressing faster. Teams with
 **Input:** "What enterprise playbook topics were covered this quarter?"
 
 **What the skill does:**
+
 1. Calls `get_conversation_filters` to retrieve the enterprise playbook IDs.
 2. Calls `summarize_client_interactions_content` with those IDs and `tracker_identifiers` for Q1 2026, asking for covered and missing topics.
 3. Presents the analysis.
 
 **Output:**
-```
+
+```text
 Playbook Enterprise — January 1 to March 31, 2026
 
 Topics covered: discovery questions, product demo, pricing objections, next steps definition

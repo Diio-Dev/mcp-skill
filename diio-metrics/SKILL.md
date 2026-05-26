@@ -45,12 +45,14 @@ Set `should_generate_graph: true` only when the user explicitly asks for a chart
 **Input:** "Give me the ranking of executives with the most meetings in April"
 
 **What the skill does:**
+
 1. Identifies: metric = meetings, scope = all executives, period = April 2026.
 2. Calls `query_metrics` with `user_question`: "Ranking of executives with the most meetings in April 2026", `should_generate_graph`: false.
 3. Presents the ranked list with the date range stated.
 
 **Output:**
-```
+
+```text
 Meeting ranking — April 1 to 30, 2026:
 
 1. Ana Demo — 18 meetings
@@ -63,12 +65,14 @@ Meeting ranking — April 1 to 30, 2026:
 **Input:** "How often did we contact Banco Galicia in the last quarter?"
 
 **What the skill does:**
+
 1. Identifies: metric = contact frequency, scope = Banco Galicia, period = last quarter.
 2. Calls `query_metrics` with `user_question`: "How many interactions did we have with Banco Galicia in Q1 2026 (January 1 to March 31)", `should_generate_graph`: false.
 3. Presents total interactions broken down by type.
 
 **Output:**
-```
+
+```text
 Interactions with Banco Galicia — January 1 to March 31, 2026:
 
 - Meetings: 4
