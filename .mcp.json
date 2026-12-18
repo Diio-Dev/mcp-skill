@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "diio": {
+      "type": "http",
+      "url": "https://login.diio.com/mcp/external/handle_server"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "diio",
+  "version": "1.1.0",
+  "description": "Ask Claude about your diio sales conversations, opportunities, forecast, commitments, CRM and calendar.",
+  "author": {
+    "name": "diio",
+    "url": "https://www.diio.com"
+  },
+  "homepage": "https://help-center.diio.com/en/integrations/how-to-integrate-diio-with-claude-using-the-mcp/",
+  "repository": "https://github.com/Diio-Dev/mcp-skill"
+}
