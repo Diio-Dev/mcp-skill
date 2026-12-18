@@ -7,5 +7,6 @@
     "url": "https://www.diio.com"
   },
   "homepage": "https://help-center.diio.com/en/integrations/how-to-integrate-diio-with-claude-using-the-mcp/",
-  "repository": "https://github.com/Diio-Dev/mcp-skill"
+  "repository": "https://github.com/Diio-Dev/mcp-skill",
+  "privacyPolicyUrl": "https://www.diio.com/mx/politicas-de-privacidad"
 }
