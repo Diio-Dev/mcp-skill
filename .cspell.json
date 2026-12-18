@@ -18,7 +18,9 @@
     "trackers",
     "qualitative",
     "quantitative",
-    "coaching"
+    "coaching",
+    "Pipedrive",
+    "Odoo"
   ],
   "ignoreRegExpList": [],
   "ignorePaths": [
